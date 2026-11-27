@@ -35,7 +35,7 @@
   gap: calc(28 * var(--su));
   margin-top: calc(28 * var(--su));
 }
-/* dois projetos: duas colunas (com três ou mais, tire a classe --2 no HTML) */
+/* duas colunas: com dois ou quatro projetos (2 × 2); com três ou seis, tire a classe --2 no HTML */
 .projetos__grade--2 { grid-template-columns: repeat(2, 1fr); }
 .projeto { transition: opacity 0.35s var(--ease), filter 0.35s var(--ease); }
 .projeto.fora { opacity: 0.22; filter: grayscale(1); pointer-events: none; }
