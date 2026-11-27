@@ -125,9 +125,31 @@
   font: 400 max(14px, calc(16.5 * var(--u))) / 1.55 var(--sans);
   color: var(--texto-2);
 }
+/* o botão vermelho e, ao lado, o link discreto do currículo em PDF */
+.hero__acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px calc(26 * var(--u));
+  margin-top: calc(24 * var(--u));
+}
+.hero__cv {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  font: 600 max(13px, calc(15 * var(--u))) / 1 var(--sans);
+  color: var(--texto);
+  text-decoration: underline;
+  text-decoration-color: var(--vermelho-texto);
+  text-underline-offset: 4px;
+}
+.hero__cv svg { width: 17px; height: 17px; flex: none; color: var(--vermelho-texto); transition: translate 0.2s var(--ease); }
+@media (hover: hover) and (pointer: fine) {
+  html:not(.rolando) .hero__cv:hover svg { translate: 0 -2px; }
+}
 .hero__botao {
   display: inline-flex;
-  margin-top: calc(24 * var(--u));
   background-color: var(--vermelho);
   transition: background-color var(--t-micro) var(--ease), scale 0.14s var(--ease);
 }
@@ -265,8 +287,10 @@
   .hero__nome { font-size: 104px; }
   .hero__cargo { font-size: 22px; margin-top: 18px; }
   .hero__texto { max-width: none; font-size: 16px; }
+  .hero__acoes { flex-direction: column; align-items: stretch; gap: 6px; }
   .hero__botao { display: flex; }
   .hero__botao > span { width: 100%; justify-content: space-between; height: 52px; font-size: 16px; }
+  .hero__cv { align-self: flex-start; font-size: 15px; }
   .hero__local { font-size: 12px; }
   .hero__dir { right: auto; top: auto; width: auto; margin-top: 56px; }
   .hero__lema { font-size: 16px; gap: 18px; }

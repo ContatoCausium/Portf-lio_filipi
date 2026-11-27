@@ -1,0 +1,138 @@
+<!doctype html>
+<!-- CV em inglês (tradução do Filipi_Moraes_CV_Senior_AI_Engineer_PT.pdf), no mesmo layout do Word: A4, Calibri,
+     títulos em azul-marinho. Gera o PDF com fonte/cv/gera-pdf.py; o PDF publicado fica em public/cv/. -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Filipi Moraes · CV · Senior AI Engineer</title>
+<style>
+  @page { size: A4; margin: 1.25cm 1.55cm 1.2cm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Calibri, Carlito, 'Segoe UI', Arial, sans-serif; font-size: 10pt; line-height: 1.13; color: #000; }
+  h1 { margin: 0; text-align: center; font-size: 15.5pt; font-weight: 700; color: #1f3864; letter-spacing: 0.01em; }
+  .titulo { margin: 2pt 0 0; text-align: center; font-size: 10.5pt; font-weight: 700; }
+  .contato { margin: 1pt 0 0; text-align: center; font-size: 10pt; }
+  h2 { margin: 6pt 0 1pt; font-size: 11.5pt; font-weight: 700; color: #1f3864; text-transform: uppercase; }
+  p { margin: 0 0 3pt; }
+  .skills p { margin: 0 0 2pt; }
+  b { font-weight: 700; }
+  h3 { margin: 4pt 0 0; font-size: 11pt; font-weight: 700; break-after: avoid; }
+  .onde { margin: 0 0 1pt; font-style: italic; }
+  .contexto { margin: 0 0 1pt; text-align: left; }
+  ul { margin: 0 0 1pt; padding-left: 24pt; }
+  li { margin: 0; padding-left: 4pt; }
+  .tec { margin: 0 0 1pt; font-size: 9pt; text-align: left; }
+  a { color: inherit; text-decoration: none; }
+</style>
+</head>
+<body>
+  <h1>FILIPI WANDERLEY DE MORAES SILVA</h1>
+  <p class="titulo">Senior AI Engineer | Generative AI | Agentic AI | AI Agents | LLM | RAG | Python</p>
+  <p class="contato">Recife, PE, Brazil (remote) | +55 (81) 9 9586-6387 | filipiwms@gmail.com</p>
+  <p class="contato">Portfolio: <a href="https://www.filipimoraes.com/en/">www.filipimoraes.com</a> | LinkedIn: <a href="https://www.linkedin.com/in/filipimoraes/">linkedin.com/in/filipimoraes</a> | GitHub: <a href="https://github.com/FilipiWanderley">github.com/FilipiWanderley</a></p>
+
+  <h2>Professional Summary</h2>
+  <p>Senior AI Engineer (GenAI Engineer / LLM Engineer) with about 10 years in software engineering and backend development and about 3 years working with Generative AI and Large Language Models (LLMs), since 2023. I currently build AI agents and conversational AI in production for a major telecom carrier, in a multi-agent LangGraph architecture: orchestrator, Agent-to-Agent (A2A) contract, state and memory, tool calling, interrupt/resume, Human-in-the-Loop, and observability with Langfuse and OpenTelemetry.</p>
+  <p>I created two multi-tenant B2B SaaS products, one for AI-powered FinOps and one for restaurant management, built end to end: product, architecture, backend, frontend, infrastructure as code and security. I combine LLM reasoning with deterministic business rules, validated data, LLM evaluation (evals), regression testing, security and AI governance (Responsible AI) to take AI solutions from proof of concept (POC) to production in a reliable, scalable, traceable and auditable way.</p>
+
+  <h2>Technical Skills</h2>
+  <div class="skills">
+    <p><b>Generative AI &amp; Agents:</b> Generative AI, LLMs, OpenAI API, Azure OpenAI, Anthropic Claude, AWS Bedrock, Agentic AI, AI Agents, Agentic Workflows, multi-agent systems, agent orchestration, LangGraph, LangChain, A2A (Agent-to-Agent), MCP (Model Context Protocol), Tool Calling / Function Calling, Structured Outputs, State &amp; Memory Management, Routing, Human-in-the-Loop, Guardrails, Prompt Engineering, Context Engineering, Conversational AI, Chatbots, LiteLLM, multi-tenant B2B SaaS, FinOps</p>
+    <p><b>RAG &amp; Data:</b> RAG (Retrieval-Augmented Generation), embeddings, semantic search, hybrid search, vector databases (pgvector, FAISS, Chroma), NLP, data ingestion and normalization, SQL, PostgreSQL, ClickHouse (columnar analytical database), MongoDB, Redis, NoSQL</p>
+    <p><b>Quality, LLMOps &amp; Observability:</b> LLMOps, AgentOps, MLOps, LLM evaluation (evals), LLM-as-a-judge, regression testing, Langfuse, OpenTelemetry, observability, monitoring, distributed tracing, logging, prompt versioning, latency and cost optimization, Pytest, Vitest, automated testing (unit, integration, regression), debugging</p>
+    <p><b>Backend &amp; Architecture:</b> Python, FastAPI, Pydantic, Go, Java, Spring Boot, TypeScript, REST APIs, JSON-RPC, Swagger/OpenAPI, systems integration, microservices, distributed systems, software architecture, System Design, scalability, resilience (retries, timeouts, fallbacks, idempotency), Clean Architecture, SOLID, code review, architecture decisions, incident investigation and root cause analysis, Scrum</p>
+    <p><b>Cloud, Multicloud &amp; DevOps:</b> Microsoft Azure (Azure OpenAI, AKS, Container Apps, Key Vault, Managed Identity, Cost Management, Resource Graph), AWS (Bedrock), Google Cloud Platform (GCP), Oracle Cloud Infrastructure (OCI), Docker, containers, Kubernetes (AKS), Infrastructure as Code (IaC, Bicep), CI/CD, DevOps (GitHub Actions with OIDC, Azure DevOps), Git</p>
+    <p><b>Security &amp; Governance:</b> LGPD (Brazil's data protection law), sensitive data masking, multi-tenancy, RLS (Row-Level Security), RBAC, OAuth 2.0, OpenID Connect, JWT, audit logging, OWASP API Security, OWASP Top 10 for LLMs, Responsible AI</p>
+    <p><b>Frontend &amp; Product:</b> React, Next.js, TanStack, Tailwind CSS, Design Systems, Supabase, Full Stack, product mindset</p>
+    <p><b>AI tools for development:</b> Claude Code, Cursor, GitHub Copilot</p>
+  </div>
+
+  <h2>Professional Experience</h2>
+  <h3>Senior AI Engineer / AI Agent Engineer</h3>
+  <p class="onde">Engineering Brasil (ENGDB), assigned to a client in the telecom sector (major carrier) | Jul 2026 – Present | Remote</p>
+  <p class="contexto">Conversational AI agent for technical support to fixed-internet customers (broadband, VoIP and TV), within an enterprise platform of specialist agents, in a large-scale enterprise environment.</p>
+  <ul>
+    <li>Develop a multi-agent architecture in LangGraph, with an orchestrator, subgraphs specialized by support stage (product identification, diagnosis, eligibility and remediation), conditional routers, shared state, interrupt/resume and handoff to human agents (Human-in-the-Loop).</li>
+    <li>Evolved the Agent-to-Agent (A2A) contract over JSON-RPC: task lifecycle (input-required, completed, failed, canceled), cancellation, execution resumption, conversation history and artifact consolidation, with Swagger documentation and tests.</li>
+    <li>Implemented product disambiguation for customers with multiple subscriptions and a fast path that reuses context already loaded, avoiding repeated calls to enterprise systems (lower latency and cost).</li>
+    <li>Refactored the prompt, state and memory layer: runtime system prompt, per-agent state and a memory adapter, separating instructions, context and persistence (context engineering).</li>
+    <li>Integrated end-to-end observability (HTTP, A2A, LangGraph, Langfuse) with OpenTelemetry: hierarchical spans, request and turn correlation, interrupt/resume tracing and failure isolation, so that a telemetry failure never interrupts the customer service. The release shipped with 534 automated tests passing.</li>
+    <li>Applied privacy in line with LGPD (masking of phone numbers and e-mails, and less data in traces) and fixed spurious traces generated by technical requests, with a reproduction test before the fix.</li>
+    <li>Integrated inventory and eligibility data following TM Forum standards (TMF638/TMF639) and business rules, and centralized the normalization of this data at the source, preserving existing contracts.</li>
+    <li>Investigate issues reported by QA using state, logs and traces, and review code with a focus on contracts, regressions, duplicate calls and the proper use of the LLM versus deterministic rules.</li>
+  </ul>
+  <p class="tec"><b>Technologies:</b> Python, LangGraph, LangChain, LiteLLM, A2A, FastAPI, Pydantic, Pytest, Langfuse, OpenTelemetry, Redis, MongoDB, Azure DevOps, CI/CD</p>
+
+  <div class="bloco">
+    <h3>AI Engineer - LLM, RAG &amp; Backend</h3>
+    <p class="onde">Accenture Brazil | Mar 2026 – Jul 2026 | Recife, PE</p>
+    <ul>
+      <li>Developed enterprise applications with LLMs (OpenAI and Claude) integrated with enterprise systems.</li>
+      <li>Implemented RAG pipelines with embeddings, contextual retrieval and semantic search over corporate documents and knowledge bases.</li>
+      <li>Built secure, scalable APIs for AI services in Python/FastAPI and Java/Spring Boot, integrated with microservices, and took part in architecture and security decisions.</li>
+    </ul>
+    <p class="tec"><b>Technologies:</b> Python, FastAPI, Java, Spring Boot, LLMs, RAG, OpenAI, Claude, REST APIs, Microservices, Docker, AWS</p>
+  </div>
+
+  <div class="bloco">
+    <h3>AI Engineer - GenAI, RAG &amp; Python (Freelance / Consulting)</h3>
+    <p class="onde">Independent projects | Jan 2023 – Mar 2026 | Remote</p>
+    <ul>
+      <li>Delivered end-to-end generative AI solutions, intelligent assistants and agents integrated with APIs, documents, databases and external services.</li>
+      <li>Built multi-source RAG pipelines (PDFs, APIs and databases) with FAISS, embeddings and source-grounded answers, exposed through low-latency FastAPI APIs.</li>
+    </ul>
+    <p class="tec"><b>Technologies:</b> Python, FastAPI, LangChain, FAISS, OpenAI, Claude, PostgreSQL, Docker, AWS</p>
+  </div>
+
+  <div class="bloco">
+    <h3>Frontend Engineer - React / Next.js</h3>
+    <p class="onde">Grupo ECS | Feb 2024 – May 2025 | Recife, PE</p>
+    <ul>
+      <li>Created a reusable Design System and the frontend architecture in React, Next.js and TypeScript, which increased sprint delivery speed by 40%.</li>
+      <li>Improved Core Web Vitals metrics by 15% and reduced rework with componentization and accessibility standards.</li>
+    </ul>
+    <p class="tec"><b>Technologies:</b> React, Next.js, TypeScript, Tailwind CSS, Figma, REST APIs, Design Systems</p>
+  </div>
+
+  <div class="bloco">
+    <h3>Software Engineer - Backend, Web &amp; Cloud (Freelance)</h3>
+    <p class="onde">Independent projects | Apr 2016 – Dec 2022 | Recife, PE</p>
+    <ul>
+      <li>Developed web applications, backend services and REST APIs, with integrations to databases and external services, plus cloud deployment and maintenance.</li>
+    </ul>
+    <p class="tec"><b>Technologies:</b> Java, JavaScript, React, REST APIs, SQL, Git, Cloud</p>
+  </div>
+
+  <h2>Own Products</h2>
+  <div class="bloco">
+    <h3>CauSium - FinOps Intelligence Platform (AI-powered B2B SaaS)</h3>
+    <p class="onde">Founder and lead engineer | early operation with enterprise customers</p>
+    <ul>
+      <li>Multicloud FinOps and Cloud Cost Optimization platform, with integrations with Azure, AWS, GCP and Oracle Cloud (OCI) and with AI Agents and an AI Copilot, to consolidate cloud costs, detect anomalies, generate savings recommendations and answer natural-language questions about spending.</li>
+      <li>Architecture that separates deterministic financial calculations from LLM reasoning: the AI investigates, explains and recommends, but does not make up figures or authorize changes.</li>
+      <li>Governance with risk-based human approval, controlled execution with rollback and an audit trail. Multi-tenancy with per-organization isolation, RLS and RBAC, including a partner (MSP) scenario managing customers.</li>
+      <li>In use by 2 enterprise organizations, with 9 Azure subscriptions integrated; handles rate limiting (HTTP 429), protects against duplicate synchronization and has 494 automated tests. IaC with Bicep, deployment on Kubernetes (AKS) and Azure Container Apps, Key Vault, Managed Identity and CI/CD on GitHub Actions via OIDC.</li>
+    </ul>
+    <p class="tec"><b>Technologies:</b> React, TypeScript, PostgreSQL, ClickHouse, Supabase Auth, PostgREST, Azure, AWS, GCP, Oracle Cloud, Kubernetes (AKS), Bicep, GitHub Actions, AI Agents, MCP, RLS, RBAC</p>
+  </div>
+
+  <div class="bloco">
+    <h3>Dinequora - Restaurant Operating System (B2B SaaS)</h3>
+    <p class="onde">Founder and lead engineer | platform for the US market</p>
+    <ul>
+      <li>Multi-location SaaS that brings together POS, orders, real-time kitchen display (KDS), recipe-based inventory depletion, finance, staff and AI-driven operational intelligence.</li>
+      <li>Transactional integrity at the POS (atomic operations, idempotency against duplicate sales, financial ledger and auditing) and an access model with 6 roles and 42 permissions, multi-tenant isolation with RLS and an audited admin panel.</li>
+      <li>1,420 automated tests and 39 of 39 integration checks passing, with 30 SQL-first migrations.</li>
+    </ul>
+    <p class="tec"><b>Technologies:</b> React, TypeScript, Vite, TanStack Router, PostgreSQL, Supabase (Auth, Realtime), Drizzle, Vitest, GitHub Actions, Cloudflare</p>
+  </div>
+
+  <h2>Education, Certifications &amp; Languages</h2>
+  <div class="skills">
+    <p><b>Education:</b> Bachelor's degree in Software Engineering, UniFatecie (2025 – 2028, in progress) | Technical degree in Systems Development, GLOBALTEC (2025 – 2026) | Technical degree in Industrial Automation, UNICORP (completed)</p>
+    <p><b>Certifications:</b> Microsoft Certified: Azure AI Engineer Associate (AI-102) | AWS Certified Machine Learning Engineer - Associate (MLA-C01) | AWS Certified AI Practitioner (AIF-C01) | Microsoft Certified: Azure AI Fundamentals (AI-900)</p>
+    <p><b>Other certifications:</b> Agentic AI (Accenture) | AWS Bedrock &amp; AI Agents | AWS Educate Intro to Generative AI | Azure AI (Microsoft) | OpenAI &amp; Prompt Engineering | OWASP API Security | GitHub Copilot (Across Environments, Advanced Features, Responsible AI)</p>
+    <p><b>Languages:</b> Portuguese (native) | English (intermediate, B2, EF SET 56/100; fluent technical reading)</p>
+  </div>
+</body>
+</html>
