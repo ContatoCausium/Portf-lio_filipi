@@ -18,6 +18,8 @@ export function nav() {
       for (const s of document.querySelectorAll('main > section[id]')) if (s.getBoundingClientRect().top <= innerHeight * 0.4) atual = s;
       const destino = new URL(a.getAttribute('href'), location.href).pathname;
       a.href = atual && atual.id !== 'topo' ? `${destino}#${atual.id}` : destino;
+      // a outra língua abre já montada (o <script> do <head> lê e apaga a marca)
+      try { sessionStorage.setItem('lingua-trocada', '1'); } catch (e) { /* sem sessionStorage: abre com a montagem */ }
     });
   }
   const secoes = links.map((a) => document.querySelector(a.getAttribute('href'))).filter(Boolean);

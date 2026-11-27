@@ -51,7 +51,10 @@
       // (?pronto na URL ou movimento reduzido). Se o motion não subir em 5 s, a página aparece pronta.
       (function () {
         var r = document.documentElement;
-        var pronto = /[?&]pronto\b/.test(location.search) || matchMedia('(prefers-reduced-motion: reduce)').matches;
+        // quem acabou de trocar de língua (PT · EN na nav) já viu a montagem: esta página abre pronta, na mesma seção
+        var trocou = false;
+        try { trocou = sessionStorage.getItem('lingua-trocada') === '1'; sessionStorage.removeItem('lingua-trocada'); } catch (e) {}
+        var pronto = /[?&]pronto\b/.test(location.search) || trocou || matchMedia('(prefers-reduced-motion: reduce)').matches;
         r.classList.add('js', pronto ? 'pronto' : 'monta');
         if (matchMedia('(hover: none)').matches) r.classList.add('toque');
         if (!pronto) setTimeout(function () { if (!window.__enxame) { r.classList.remove('monta'); r.classList.add('pronto'); } }, 5000);
