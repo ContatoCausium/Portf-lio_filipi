@@ -61,6 +61,7 @@
 
 /* setas e ícones de traço (desenhados aqui) */
 .ico { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.ico.ico--marca { fill: currentColor; stroke: none; }   /* logo de marca (Behance): preenchido, não traço */
 
 /* abas com sublinhado vermelho (filtro dos projetos) */
 .abas {
