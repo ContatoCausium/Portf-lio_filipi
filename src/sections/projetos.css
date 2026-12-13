@@ -37,6 +37,10 @@
 }
 /* duas colunas: com dois ou quatro projetos (2 × 2); com três ou seis, tire a classe --2 no HTML */
 .projetos__grade--2 { grid-template-columns: repeat(2, 1fr); }
+/* cinco projetos: três em cima e os dois de baixo centralizados (grade de 6, cada card ocupa 2) */
+.projetos__grade--5 { grid-template-columns: repeat(6, 1fr); }
+.projetos__grade--5 > .projeto { grid-column: span 2; }
+.projetos__grade--5 > .projeto:nth-child(4) { grid-column: 2 / span 2; }
 .projeto { transition: opacity 0.35s var(--ease), filter 0.35s var(--ease); }
 .projeto.fora { opacity: 0.22; filter: grayscale(1); pointer-events: none; }
 .projeto.some { display: none; }
