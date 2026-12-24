@@ -85,7 +85,20 @@
 
 @media (max-width: 1100px) and (min-width: 761px) {
   .servicos__grade { grid-template-columns: 1fr 1fr; }
-  .nav__links { gap: 26px; }
+  .nav__links { gap: 17px; }
+  .nav__links a { font-size: 15px; }
+}
+/* tablet e janela estreita: o hero encolhe e os textos têm tamanho mínimo; aperta para nada encostar no pé */
+@media (max-width: 1200px) and (min-width: 761px) {
+  .hero--sites .hero__acoes { flex-wrap: nowrap; gap: 18px; white-space: nowrap; }
+  .hero--sites .hero__botao > span { gap: 16px; padding: 0 16px; }
+  .hero--sites .hero__texto { max-width: none; line-height: 1.45; }
+  .hero--sites .hero__local { display: none; }
+}
+@media (max-width: 940px) and (min-width: 761px) {
+  .hero--sites .hero__papel, .hero--sites .hero__status { display: none; }   /* encostariam no título */
+  .nav:has(.orca--nav) .nav__links { display: none; }
+  .nav:has(.orca--nav) .nav__dentro { grid-template-columns: 1fr auto; }
 }
 @media (max-width: 760px) {
   .orca--nav { padding: 0 13px; gap: 8px; font-size: 14px; }
