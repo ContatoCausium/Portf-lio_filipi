@@ -1,0 +1,108 @@
+/* Página de sites: só o que ela tem a mais que o portfólio. O resto vem das seções de lá. */
+
+/* botão do orçamento: bloco vermelho com o WhatsApp */
+.orca {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: 0 24px;
+  background-color: var(--vermelho);
+  font: 600 16px / 1.2 var(--sans);
+  color: var(--branco);
+  transition: background-color var(--t-micro) var(--ease), scale 0.14s var(--ease);
+}
+.orca svg { flex: none; width: 20px; height: 20px; }
+.orca:active { scale: 0.97; }
+@media (hover: hover) and (pointer: fine) {
+  html:not(.rolando) .orca:hover { background-color: #ff3a2e; }
+}
+.orca--nav { min-height: 44px; padding: 0 18px; gap: 10px; font-size: 15px; white-space: nowrap; }
+.contato__orca { margin-top: calc(36 * var(--su)); }
+
+/* SEU SITE ocupa a mesma largura de PORTFÓLIO, e a foto cai no vão entre as palavras */
+:lang(pt) .hero--sites .hero__titulo { word-spacing: 0.42em; }
+.vitrine .titulo-grot { text-wrap: balance; }
+.servicos .titulo-cond { line-height: 1.12; }   /* o acento de VOCÊ não encosta na linha de cima */
+
+/* 01: o site de cliente em destaque */
+.destaque {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: calc(56 * var(--su));
+  align-items: center;
+  margin-top: var(--s-titulo-conteudo);
+  padding-bottom: calc(48 * var(--su));
+  border-bottom: 1px solid var(--fio);
+}
+.destaque__texto .projeto__num { display: block; font-size: calc(72 * var(--su)); }
+.destaque__nome {
+  margin-top: calc(18 * var(--su));
+  font: 800 calc(30 * var(--su)) / 1.1 var(--sans);
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+.destaque__meta {
+  margin-top: 10px;
+  font: 500 13px / 1.4 var(--sans);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--texto-2);
+}
+.destaque__p { margin: calc(22 * var(--su)) 0 calc(18 * var(--su)); font: 400 var(--s-corpo) / 1.65 var(--sans); color: var(--texto-2); }
+.vitrine .projetos__grade { margin-top: calc(48 * var(--su)); }
+
+/* 02: serviços */
+.servicos__grade {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: calc(20 * var(--su));
+  margin-top: var(--s-titulo-conteudo);
+}
+.servico {
+  display: flex;
+  flex-direction: column;
+  padding: calc(28 * var(--su)) calc(24 * var(--su)) calc(18 * var(--su));
+  border: 1px solid var(--cartao-borda);
+  background-color: var(--cartao);
+}
+.servico__nome {
+  margin-top: calc(28 * var(--su));
+  font: 800 calc(21 * var(--su)) / 1.15 var(--sans);
+  letter-spacing: -0.03em;
+  text-transform: uppercase;
+}
+.servico__p { margin: 14px 0 22px; font: 400 15px / 1.6 var(--sans); color: var(--texto-2); }
+.servico .tags { gap: 8px; margin-top: auto; }
+.servico .tags li { padding: 8px 10px; font-size: 13px; }
+.servico .link-seta { align-self: flex-start; margin-top: 16px; }
+
+/* 04: dúvidas (a sanfona da trajetória, com o número no lugar do ano) */
+.duvidas__grade { display: grid; grid-template-columns: 0.55fr 1fr; gap: calc(56 * var(--su)); align-items: start; }
+.duvidas .sanfona__cab { grid-template-columns: 56px 1fr 44px; }
+.duvidas .sanfona__corpo p { max-width: 700px; padding-left: 56px; }
+
+@media (max-width: 1100px) and (min-width: 761px) {
+  .servicos__grade { grid-template-columns: 1fr 1fr; }
+  .nav__links { gap: 26px; }
+}
+@media (max-width: 760px) {
+  .orca--nav { padding: 0 13px; gap: 8px; font-size: 14px; }
+  .orca--nav svg { width: 18px; height: 18px; }
+  .contato__orca { display: flex; }
+  .destaque { grid-template-columns: 1fr; gap: 26px; margin-top: 28px; padding-bottom: 36px; }
+  .destaque__texto .projeto__num { font-size: 46px; }
+  .destaque__nome { margin-top: 12px; font-size: 26px; }
+  .servicos__grade { grid-template-columns: 1fr; gap: 14px; }
+  .servico { padding: 24px 20px 12px; }
+  .servico__nome { margin-top: 16px; }
+  .servico .tags { margin-top: 0; }
+  .duvidas__grade { grid-template-columns: 1fr; gap: 32px; }
+  .duvidas .sanfona__cab { grid-template-columns: 34px 1fr 32px; }
+  .duvidas .sanfona__ano { grid-column: 1; }
+  .duvidas .sanfona__quem { grid-column: 2; }
+  .duvidas .sanfona__sinal { grid-column: 3; grid-row: 1; }
+  .duvidas .sanfona__quem strong { font-size: 18px; }
+  .duvidas .sanfona__corpo p { padding-left: 34px; }
+}

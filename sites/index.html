@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Criação de sites sob medida · Filipi Moraes</title>
+    <meta name="description" content="Landing page, site institucional, cinematográfico ou com IA, feito sob medida por Filipi Moraes. Veja projetos no ar e peça um orçamento pelo WhatsApp." />
+    <meta name="theme-color" content="#0b0909" />
+    <link rel="canonical" href="https://www.filipimoraes.com/sites/" />
+    <!-- prévia de link (LinkedIn, WhatsApp, X): sem isso o LinkedIn pega a primeira imagem da página -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Filipi Moraes" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:url" content="https://www.filipimoraes.com/sites/" />
+    <meta property="og:title" content="Criação de sites sob medida · Filipi Moraes" />
+    <meta property="og:description" content="Landing page, site institucional, cinematográfico ou com IA, feito sob medida por Filipi Moraes. Veja projetos no ar e peça um orçamento pelo WhatsApp." />
+    <meta property="og:image" content="https://www.filipimoraes.com/og-sites.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Seu site no ar: criação de sites por Filipi Moraes" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Criação de sites sob medida · Filipi Moraes" />
+    <meta name="twitter:description" content="Landing page, site institucional, cinematográfico ou com IA, feito sob medida por Filipi Moraes. Veja projetos no ar e peça um orçamento pelo WhatsApp." />
+    <meta name="twitter:image" content="https://www.filipimoraes.com/og-sites.jpg" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate" hreflang="pt-BR" href="https://www.filipimoraes.com/sites/" />
+    <link rel="alternate" hreflang="en" href="https://www.filipimoraes.com/en/sites/" />
+    <link rel="alternate" hreflang="x-default" href="https://www.filipimoraes.com/sites/" />
+    <!-- dados estruturados: o serviço (só o que aparece na página) -->
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "@id": "https://www.filipimoraes.com/sites/#servico", "name": "Criação de sites", "description": "Landing page, site institucional, cinematográfico ou com IA, feito sob medida por Filipi Moraes. Veja projetos no ar e peça um orçamento pelo WhatsApp.", "url": "https://www.filipimoraes.com/sites/", "provider": {"@type": "Person", "@id": "https://www.filipimoraes.com/#filipi", "name": "Filipi Moraes", "url": "https://www.filipimoraes.com/", "email": "mailto:filipiwms@gmail.com", "telephone": "+55 81 99586-6387"}, "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Tipos de site", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Landing page"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Site institucional"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Site cinematográfico"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Site com IA e automação"}}]}}</script>
+    <!-- no dev do Vite o CSS entra pelo JS: o body espera escondido até src/estilo.js (ou 6 s, se algo falhar), e nada
+         transiciona do estilo padrão do navegador para o da página -->
+    <style>html { background: #0b0909; } html:not(.com-estilo) body { visibility: hidden; animation: mostra 0s 6s forwards; } @keyframes mostra { to { visibility: visible; } } html:not(.assentou) *, html:not(.assentou) ::before, html:not(.assentou) ::after { transition: none !important; }</style>
+    <noscript><style>body { visibility: visible !important; animation: none; }</style></noscript>
+    <link rel="preload" as="image" href="/img/filipi-perfil.webp" imagesrcset="/img/filipi-perfil-450.webp 450w, /img/filipi-perfil-640.webp 640w, /img/filipi-perfil.webp 900w" imagesizes="(max-width: 760px) 84vw, 36vw" fetchpriority="high" />
+    <script>
+      // ?reel (ou ?reel=0.75): para gravar a tela com o celular. Baixa só o branco das letras (padrão 0.82, entre 0.5 e
+      // 1) e esconde a barra de rolagem; o resto da página fica igual.
+      (function () {
+        var r = new URLSearchParams(location.search).get('reel');
+        if (r === null) return;
+        var k = Math.min(1, Math.max(0.5, parseFloat(r) || 0.82));
+        document.documentElement.classList.add('reel');
+        document.documentElement.style.setProperty('--reel', k);
+      })();
+    </script>
+    <script>
+      // "monta": os agentes constroem a página na frente de quem vê. "pronto": a página já abre montada
+      // (?pronto na URL ou movimento reduzido). Se o motion não subir em 5 s, a página aparece pronta.
+      (function () {
+        var r = document.documentElement;
+        // quem acabou de trocar de língua (PT · EN na nav) já viu a montagem: esta página abre pronta, na mesma seção
+        var trocou = false;
+        try { trocou = sessionStorage.getItem('lingua-trocada') === '1'; sessionStorage.removeItem('lingua-trocada'); } catch (e) {}
+        var pronto = /[?&]pronto\b/.test(location.search) || trocou || matchMedia('(prefers-reduced-motion: reduce)').matches;
+        r.classList.add('js', pronto ? 'pronto' : 'monta');
+        if (matchMedia('(hover: none)').matches) r.classList.add('toque');
+        if (!pronto) setTimeout(function () { if (!window.__enxame) { r.classList.remove('monta'); r.classList.add('pronto'); } }, 5000);
+      })();
+    </script>
+  </head>
+  <body>
+    <!-- @secao icones -->
+    <!-- @secao sites-nav -->
+    <main>
+      <!-- @secao sites-hero -->
+      <!-- @secao sites-projetos -->
+      <!-- @secao sites-servicos -->
+      <!-- @secao sites-metodo -->
+      <!-- @secao sites-duvidas -->
+      <!-- @secao sites-contato -->
+    </main>
+    <!-- @secao barra -->
+    <script type="module" src="/src/sites.js"></script>
+  </body>
+</html>

@@ -60,6 +60,8 @@ export default defineConfig({
       input: {
         pt: resolve(raiz, 'index.html'),
         en: resolve(raiz, 'en/index.html'),
+        sites: resolve(raiz, 'sites/index.html'),
+        sitesEn: resolve(raiz, 'en/sites/index.html'),
         privacidade: resolve(raiz, 'privacidade/index.html'),
         privacy: resolve(raiz, 'en/privacy/index.html'),
       },

@@ -31,7 +31,8 @@ const naTela = (el) => {
   return r.bottom > 0 && r.top < innerHeight && r.width > 0;
 };
 
-export function enxame(barra) {
+// vel0: a velocidade inicial dos agentes (a página de sites abre em 2×); o botão da barra troca depois
+export function enxame(barra, vel0 = 1) {
   window.__enxame = true;
 
   const camadas = [...document.querySelectorAll('[data-camada]')].map((el, i) => ({
@@ -78,7 +79,7 @@ export function enxame(barra) {
   let feitas = 0;
   let introViva = false;
   let primeiraLeva = false;
-  let base = 1;
+  let base = vel0;
   let turbo = 1;
   let emTour = false;
   let rolagemTour = null;
@@ -98,6 +99,7 @@ export function enxame(barra) {
   let novidade = new Promise((r) => (sinal = r));
   const avisa = () => { const s = sinal; novidade = new Promise((r) => (sinal = r)); s(); };
   const aplicaVel = () => gsap.globalTimeline.timeScale(base * turbo);
+  if (base !== 1) { barra.vel(base); aplicaVel(); }
 
   // ---------- montagens ----------
   function montaGrupos() {

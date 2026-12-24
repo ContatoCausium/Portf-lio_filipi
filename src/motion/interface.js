@@ -132,11 +132,20 @@ function sanfona(lista) {
   marcaToque(lista);
 }
 
-// formulário: monta o e-mail com o que a pessoa escreveu
+// formulário: monta o e-mail com o que a pessoa escreveu; com data-destino="whatsapp" (página de sites), abre o
+// WhatsApp com o pedido de orçamento pronto. Nada vai para um servidor nosso.
 function formulario(form) {
   form.addEventListener('submit', (e) => {
     e.preventDefault();
     const d = new FormData(form);
+    if (form.dataset.destino === 'whatsapp') {
+      const pedido = t(
+        `Oi, Filipi! Quero um orçamento de site.\n\nNome: ${d.get('nome')}\nEmpresa ou ramo: ${d.get('empresa')}\n\nO que o site precisa fazer:\n${d.get('tarefa')}`,
+        `Hi Filipi! I'd like a quote for a website.\n\nName: ${d.get('nome')}\nCompany or industry: ${d.get('empresa')}\n\nWhat the site needs to do:\n${d.get('tarefa')}`,
+      );
+      window.open(`https://wa.me/5581995866387?text=${encodeURIComponent(pedido)}`, '_blank', 'noopener');
+      return;
+    }
     const corpo = t(
       `Nome: ${d.get('nome')}\nE-mail: ${d.get('email')}\n\nAssunto:\n${d.get('tarefa')}`,
       `Name: ${d.get('nome')}\nEmail: ${d.get('email')}\n\nTopic:\n${d.get('tarefa')}`,
